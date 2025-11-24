@@ -1,5 +1,5 @@
 {
-  "name": "my-turborepo",
+  "name": "autocall",
   "private": true,
   "scripts": {
     "build": "turbo run build",
