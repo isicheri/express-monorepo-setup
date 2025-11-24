@@ -14,4 +14,3 @@ export const config = cleanEnv(process.env, {
     
 
 });
-console.log(config);
